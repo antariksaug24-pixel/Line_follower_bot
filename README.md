@@ -1,0 +1,2 @@
+# Line_follower_bot
+This repository contains the complete code, circuit design, and documentation for a line follower robot built using Arduino and infrared (IR) sensors. The robot detects and follows a predefined path (black line) by continuously reading sensor inputs and adjusting motor speeds accordingly. The project demonstrates basic robotics concepts such as sensor integration, motor control, and decision-making logic using Arduino.
